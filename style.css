@@ -1,5 +1,8 @@
 
-/* ANGOLAN TECH - IDENTIDADE VISUAL OFICIAL */
+/* =================================
+   ANGOLAN TECH
+   DESIGN INSTITUCIONAL
+   ================================= */
 
 :root {
   --azul: #07182d;
@@ -8,7 +11,10 @@
   --dourado: #ffc400;
   --branco: #ffffff;
   --cinza: #cbd5e1;
+  --fundo-card: #10243b;
 }
+
+/* CONFIGURAÇÃO GERAL */
 
 * {
   margin: 0;
@@ -21,207 +27,395 @@ html {
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: var(--azul);
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--azul-escuro);
   color: var(--branco);
   line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  transition: all 0.3s ease;
+}
+
+img {
+  max-width: 100%;
 }
 
 /* CABEÇALHO */
 
 header {
   text-align: center;
-  padding: 55px 20px;
+  padding: 45px 20px 35px;
   background: linear-gradient(
     135deg,
-    var(--azul-escuro),
-    var(--azul-claro)
+    #07182d,
+    #102943,
+    #07182d
   );
-  border-bottom: 3px solid var(--dourado);
+  border-bottom: 2px solid var(--dourado);
+}
+
+header img {
+  width: 105px;
+  height: auto;
+  margin-bottom: 12px;
 }
 
 header h2 {
-  font-size: 34px;
-  font-weight: 900;
+  font-size: 30px;
   letter-spacing: 3px;
-  color: var(--branco);
+  font-weight: 800;
 }
 
-header span {
+header h2 span,
+footer h3 span {
   color: var(--dourado);
 }
 
 header p {
-  color: var(--dourado);
-  font-size: 15px;
+  color: var(--cinza);
+  font-size: 14px;
   letter-spacing: 1px;
+  margin-top: 5px;
 }
 
 /* MENU */
 
 nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 25px;
-  padding: 18px 12px;
-  background: #0b2038;
-  border-bottom: 1px solid #263e58;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 10px;
+  background: rgba(4, 13, 26, 0.97);
+  border-bottom: 1px solid rgba(255, 196, 0, 0.25);
 }
 
 nav a {
   color: var(--branco);
   text-decoration: none;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: bold;
-  transition: 0.3s;
+  padding: 8px 12px;
+  border-radius: 5px;
 }
 
 nav a:hover {
-  color: var(--dourado);
+  background: var(--dourado);
+  color: var(--azul-escuro);
 }
 
 /* CONTEÚDO */
 
 main {
-  max-width: 1100px;
+  width: 100%;
+  max-width: 1150px;
   margin: auto;
-  padding: 25px;
 }
 
 section {
-  padding: 65px 20px;
-  border-bottom: 1px solid #263e58;
+  padding: 65px 30px;
+  scroll-margin-top: 75px;
 }
 
 section h2 {
   color: var(--dourado);
   font-size: 29px;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
+  line-height: 1.3;
 }
 
 section h3 {
   color: var(--dourado);
-  margin-top: 20px;
+  font-size: 19px;
+  margin: 24px 0 10px;
 }
 
 section p {
   color: var(--cinza);
-  margin-bottom: 12px;
+  margin-bottom: 15px;
+  font-size: 15px;
 }
 
 /* APRESENTAÇÃO PRINCIPAL */
 
 .hero {
-  text-align: center;
-  padding-top: 100px;
-  padding-bottom: 100px;
-  background: radial-gradient(
-    circle at center,
-    #153b60,
-    var(--azul) 70%
-  );
-  border-radius: 12px;
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(255, 196, 0, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #07182d,
+      #102943
+    );
+  padding: 80px 45px;
+  border-bottom: 1px solid rgba(255, 196, 0, 0.2);
+}
+
+.hero > p:first-child {
+  color: var(--dourado);
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
 }
 
 .hero h1 {
-  font-size: 45px;
-  line-height: 1.2;
-  margin: 20px 0;
-  font-weight: 900;
+  font-size: clamp(34px, 6vw, 58px);
+  max-width: 800px;
+  line-height: 1.15;
+  margin: 15px 0 22px;
+  color: var(--branco);
 }
 
-.hero h1 span,
-h2 {
+.hero h1 span {
   color: var(--dourado);
 }
 
-/* SERVIÇOS */
+.hero p {
+  max-width: 680px;
+  font-size: 16px;
+}
+
+/* SECÇÕES */
+
+#sobre,
+#projetos,
+#noticias,
+#parcerias,
+#perguntas {
+  background: var(--azul);
+}
+
+#servicos,
+#inovacao,
+#contacto,
+#junte-se {
+  background: var(--azul-claro);
+}
+
+/* CARTÕES */
 
 .service {
-  background: linear-gradient(
-    135deg,
-    #102943,
-    #0a1d32
-  );
+  background: var(--fundo-card);
+  border: 1px solid rgba(255, 196, 0, 0.16);
+  border-radius: 12px;
   padding: 25px;
-  margin: 18px 0;
-  border-left: 4px solid var(--dourado);
-  border-radius: 10px;
-  transition: 0.3s;
+  margin: 20px 0;
+  transition: transform 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
 }
 
 .service:hover {
-  transform: translateY(-4px);
-  border-left-width: 7px;
-  background: #163653;
+  transform: translateY(-5px);
+  border-color: var(--dourado);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
-/* LIGAÇÕES E BOTÕES */
-
-a {
-  transition: 0.3s;
+.service h3 {
+  margin-top: 0;
 }
 
-button {
+.service p:last-child {
+  margin-bottom: 0;
+}
+
+/* BOTÕES */
+
+.action-link {
+  display: inline-block;
   background: var(--dourado);
-  color: var(--azul-escuro);
-  border: none;
-  padding: 13px 25px;
-  border-radius: 6px;
+  color: var(--azul-escuro) !important;
+  text-decoration: none;
   font-weight: bold;
-  cursor: pointer;
+  padding: 13px 22px;
+  border-radius: 7px;
+  margin: 8px 5px 8px 0;
+  transition: all 0.3s ease;
 }
 
-button:hover {
-  background: #ffe080;
+.action-link:hover {
+  background: var(--branco);
+  transform: translateY(-3px);
+}
+
+.secondary-link {
+  display: inline-block;
+  color: var(--dourado);
+  font-weight: bold;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+.secondary-link:hover {
+  color: var(--branco);
+}
+
+/* PERGUNTAS FREQUENTES */
+
+.faq-item {
+  background: var(--fundo-card);
+  padding: 20px;
+  border-radius: 9px;
+  margin: 15px 0;
+  border-left: 3px solid var(--dourado);
+}
+
+.faq-item h3 {
+  margin-top: 0;
+}
+
+/* DESTAQUES */
+
+.highlight {
+  color: var(--dourado);
+}
+
+.small-note {
+  font-size: 12px;
+  color: #aebdce;
 }
 
 /* RODAPÉ */
 
 footer {
-  text-align: center;
-  padding: 40px 15px;
   background: var(--azul-escuro);
-  color: var(--dourado);
   border-top: 2px solid var(--dourado);
+  padding: 45px 20px;
+  text-align: center;
+}
+
+footer h3 {
+  font-size: 24px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
 }
 
 footer p {
-  font-size: 13px;
   color: var(--cinza);
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+section {
+  animation: aparecer 0.6s ease both;
 }
 
 /* TELEMÓVEIS */
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
+
   header {
-    padding: 35px 12px;
+    padding: 30px 15px;
+  }
+
+  header img {
+    width: 85px;
   }
 
   header h2 {
-    font-size: 27px;
-  }
-
-  .hero {
-    padding: 65px 12px;
-  }
-
-  .hero h1 {
-    font-size: 31px;
+    font-size: 24px;
   }
 
   nav {
-    gap: 14px;
+    gap: 4px;
+    padding: 10px 5px;
   }
 
-  main {
-    padding: 12px;
+  nav a {
+    font-size: 11px;
+    padding: 7px 8px;
   }
 
   section {
-    padding: 45px 12px;
+    padding: 45px 18px;
   }
 
   section h2 {
-    font-si
+    font-size: 25px;
+  }
+
+  section h3 {
+    font-size: 17px;
+  }
+
+  section p {
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 390px;
+    padding: 55px 22px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .service {
+    padding: 20px;
+    margin: 15px 0;
+  }
+
+  .action-link {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+
+  footer {
+    padding: 35px 15px;
+  }
+}
+
+/* COMPUTADORES */
+
+@media (min-width: 900px) {
+
+  section {
+    padding: 75px 55px;
+  }
+
+  .service {
+    padding: 30px;
+  }
+
+  .hero {
+    min-height: 520px;
+  }
+
+}
