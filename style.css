@@ -1,4 +1,15 @@
 
+/* ANGOLAN TECH - IDENTIDADE VISUAL OFICIAL */
+
+:root {
+  --azul: #07182d;
+  --azul-claro: #102943;
+  --azul-escuro: #040d1a;
+  --dourado: #ffc400;
+  --branco: #ffffff;
+  --cinza: #cbd5e1;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -11,121 +22,208 @@ html {
 
 body {
   font-family: Arial, sans-serif;
-  background: #07182d;
-  color: #ffffff;
+  background: var(--azul);
+  color: var(--branco);
   line-height: 1.7;
 }
 
+/* CABEÇALHO */
+
 header {
   text-align: center;
-  padding: 35px 15px;
-  background: #061222;
-  border-bottom: 2px solid #ffc400;
+  padding: 55px 20px;
+  background: linear-gradient(
+    135deg,
+    var(--azul-escuro),
+    var(--azul-claro)
+  );
+  border-bottom: 3px solid var(--dourado);
 }
 
 header h2 {
-  font-size: 27px;
-  letter-spacing: 2px;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: var(--branco);
 }
 
 header span {
-  color: #ffc400;
+  color: var(--dourado);
 }
 
 header p {
-  color: #ffc400;
+  color: var(--dourado);
+  font-size: 15px;
+  letter-spacing: 1px;
 }
+
+/* MENU */
 
 nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 20px;
-  padding: 18px 10px;
-  background: #102943;
+  gap: 25px;
+  padding: 18px 12px;
+  background: #0b2038;
+  border-bottom: 1px solid #263e58;
 }
 
 nav a {
-  color: white;
+  color: var(--branco);
   text-decoration: none;
   font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
 nav a:hover {
-  color: #ffc400;
+  color: var(--dourado);
 }
 
+/* CONTEÚDO */
+
 main {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: auto;
-  padding: 20px;
+  padding: 25px;
 }
 
 section {
-  padding: 65px 15px;
-  border-bottom: 1px solid #243b53;
+  padding: 65px 20px;
+  border-bottom: 1px solid #263e58;
 }
+
+section h2 {
+  color: var(--dourado);
+  font-size: 29px;
+  margin-bottom: 20px;
+}
+
+section h3 {
+  color: var(--dourado);
+  margin-top: 20px;
+}
+
+section p {
+  color: var(--cinza);
+  margin-bottom: 12px;
+}
+
+/* APRESENTAÇÃO PRINCIPAL */
 
 .hero {
   text-align: center;
-  padding-top: 90px;
-  padding-bottom: 90px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background: radial-gradient(
+    circle at center,
+    #153b60,
+    var(--azul) 70%
+  );
+  border-radius: 12px;
 }
 
 .hero h1 {
-  font-size: 38px;
+  font-size: 45px;
   line-height: 1.2;
   margin: 20px 0;
+  font-weight: 900;
 }
 
 .hero h1 span,
 h2 {
-  color: #ffc400;
+  color: var(--dourado);
 }
 
-section h2 {
-  margin-bottom: 20px;
-  font-size: 28px;
-}
-
-section h3 {
-  margin-top: 20px;
-  color: #ffc400;
-}
-
-section p {
-  color: #d0d9e4;
-}
+/* SERVIÇOS */
 
 .service {
-  background: #102943;
-  padding: 20px;
-  margin: 15px 0;
-  border-left: 3px solid #ffc400;
-  border-radius: 8px;
+  background: linear-gradient(
+    135deg,
+    #102943,
+    #0a1d32
+  );
+  padding: 25px;
+  margin: 18px 0;
+  border-left: 4px solid var(--dourado);
+  border-radius: 10px;
+  transition: 0.3s;
 }
+
+.service:hover {
+  transform: translateY(-4px);
+  border-left-width: 7px;
+  background: #163653;
+}
+
+/* LIGAÇÕES E BOTÕES */
+
+a {
+  transition: 0.3s;
+}
+
+button {
+  background: var(--dourado);
+  color: var(--azul-escuro);
+  border: none;
+  padding: 13px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffe080;
+}
+
+/* RODAPÉ */
 
 footer {
   text-align: center;
-  padding: 35px 15px;
-  background: #061222;
-  color: #ffc400;
+  padding: 40px 15px;
+  background: var(--azul-escuro);
+  color: var(--dourado);
+  border-top: 2px solid var(--dourado);
 }
 
 footer p {
   font-size: 13px;
+  color: var(--cinza);
 }
 
+/* TELEMÓVEIS */
+
 @media (max-width: 600px) {
+  header {
+    padding: 35px 12px;
+  }
+
+  header h2 {
+    font-size: 27px;
+  }
+
+  .hero {
+    padding: 65px 12px;
+  }
+
   .hero h1 {
-    font-size: 30px;
+    font-size: 31px;
   }
 
   nav {
-    gap: 12px;
+    gap: 14px;
   }
 
   main {
     padding: 12px;
+  }
+
+  section {
+    padding: 45px 12px;
+  }
+
+  section h2 {
+    font-size: 25px;
   }
 }
